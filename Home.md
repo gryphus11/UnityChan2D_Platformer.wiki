@@ -1,1 +1,1 @@
-Welcome to the UnityChan2D_Platformer wiki!
+제작을 하면서 개발관련 자료를 올립니다.
